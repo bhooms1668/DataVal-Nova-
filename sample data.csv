@@ -1,0 +1,31 @@
+order_id,customer_name,country_code,phone_number,email,order_date,order_time,product_id,product_name,quantity,unit_price,payment_mode,total_amount
+ORD001,Rahul Sharma,IN,9876543210,rahul@gmail.com,2025-06-15,14:30:00,P101,Wireless Mouse,2,500,Credit Card,1000
+ORD002,Priya Nair,IN,987654321,priya@gmail.com,2025-06-15,09:15:00,P102,Keyboard,1,1200,UPI,1200
+ORD003,John Tan,SG,81234567,john@gmail.com,2025-06-16,11:45:00,P103,Monitor,1,15000,Credit Card,15000
+ORD004,Sarah Lim,SG,812345678,sarah@gmail.com,2025-06-16,13:20:00,P104,Laptop Stand,2,800,Cash,1600
+ORD005,Amit Verma,IN,9988776655,amit@gmail.com,2025/06/17,15:10:00,P105,USB Hub,1,700,Debit Card,700
+ORD006,Emily Wong,SG,87654321,emily@gmail.com,2025-06-17,25:00:00,P106,Webcam,1,2500,Credit Card,2500
+ORD007,David Lee,SG,76543210,david@gmail.com,2025-06-18,10:00:00,P107,Headphones,2,2000,PayNow,4000
+ORD008,Sneha Kapoor,IN,9123456789,sneha@gmail.com,2025-06-18,16:40:00,P108,SSD,1,4500,UPI,4500
+ORD009,Michael Tan,SG,1234567,michael@gmail.com,2025-06-18,12:00:00,P109,Power Bank,1,1200,Credit Card,1200
+ORD010,Riya Gupta,IN,9988776655,riya@gmail,2025-06-19,18:00:00,P110,Router,1,3500,Credit Card,3500
+ORD011,Arjun Singh,IN,9876543210,arjun@gmail.com,2025-06-19,09:00:00,P111,Mouse Pad,0,300,UPI,0
+ORD012,Kevin Ong,SG,88888888,kevin@gmail.com,2025-06-19,14:00:00,P112,External HDD,1,-5000,Credit Card,-5000
+ORD013,Neha Jain,IN,9876543211,neha@gmail.com,2025-06-20,11:00:00,P113,Speaker,2,2500,UPI,5000
+ORD014,Tan Wei,SG,82345678,tan@gmail.com,2025-06-20,12:30:00,P114,Keyboard,1,1300,PayNow,1300
+ORD015,Aakash Roy,IN,,aakash@gmail.com,2025-06-21,10:00:00,P115,Laptop Bag,1,1500,Debit Card,1500
+ORD016,Maya Das,IN,9988771122,,2025-06-21,10:30:00,P116,SSD,1,5000,UPI,5000
+ORD017,Chris Tan,SG,81230000,chris@gmail.com,,11:00:00,P117,Dock,1,2200,Credit Card,2200
+ORD018,Rohit Kumar,IN,9123409876,rohit@gmail.com,2025-06-22,,P118,Monitor,1,12000,Credit Card,12000
+ORD019,Anita Rao,IN,9999999999,anita@gmail.com,2025-06-22,13:00:00,,Router,1,3000,UPI,3000
+ORD020,Ben Lee,SG,83334444,ben@gmail.com,2025-06-22,14:00:00,P120,,1,1800,PayNow,1800
+ORD021,Kiran Patel,IN,9876501234,kiran@gmail.com,2025-06-23,15:00:00,P121,Mouse,,400,UPI,400
+ORD022,Sonia Shah,IN,9876512345,sonia@gmail.com,2025-06-23,16:00:00,P122,Keyboard,1,,UPI,1200
+ORD023,Jason Lim,SG,84445555,jason@gmail.com,2025-06-23,17:00:00,P123,Webcam,1,2500,,2500
+ORD024,Pooja Mehta,IN,9876523456,pooja@gmail.com,2025-06-24,09:30:00,P124,SSD,2,4500,UPI,9000
+ORD025,Ryan Koh,SG,85556666,ryan@gmail.com,2025-06-24,10:30:00,P125,Headphones,1,3000,Credit Card,3000
+ORD026,Ishita Sen,IN,9876534567,ishita@gmail.com,2025-13-24,11:30:00,P126,Router,1,3500,UPI,3500
+ORD027,Marcus Ong,SG,86667777,marcus@gmail.com,2025-06-24,99:99:99,P127,Speaker,1,2200,Cash,2200
+ORD028,Deepak Verma,IN,12345,deepak@gmail.com,2025-06-25,12:00:00,P128,Laptop,1,55000,Credit Card,55000
+ORD029,Alicia Tan,SG,87778888,alicia@gmail,2025-06-25,13:00:00,P129,Tablet,1,25000,PayNow,25000
+ORD030,Varun Gupta,IN,9876549999,varun@gmail.com,2025-06-25,14:00:00,P130,Printer,3,6000,UPI,18000
